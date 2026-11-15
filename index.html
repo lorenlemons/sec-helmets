@@ -185,15 +185,15 @@ footer p{margin:4px 0;max-width:70ch}
 
   <footer>
     <p>Schedule as released by the SEC. Games are on Saturday unless another day is noted. Kickoff times are Eastern and shown once they're set; dates can change.</p>
-    <p>Scores and records through Week 10. Rankings are from the AP Top 25 released November 8. Small numbers before a team name are AP ranks.</p>
-    <p>Helmets are generic icons in school colors, not official team marks. Updated November 8, 2026.</p>
+    <p>Scores and records through Week 11 (Ole Miss at Oklahoma moved to Sunday, Nov. 15, pending). Rankings are from the AP Top 25 released November 8. Small numbers before a team name are AP ranks.</p>
+    <p>Helmets are generic icons in school colors, not official team marks. Updated November 15, 2026.</p>
   </footer>
 </main>
 
 <script>
 // ===== DATA (update weekly) =====
-// Update log: scores through Week 10; AP poll of Nov 8, 2026.
-const UPDATED = "November 8, 2026";
+// Update log: scores through Week 11 (Ole Miss-Oklahoma pending, moved to Sunday); AP poll of Nov 8, 2026.
+const UPDATED = "November 15, 2026";
 
 // AP Top 25 rank by team key (SEC teams and ranked opponents)
 const RANK = { uga:1, ala:7, tex:8, tenn:9, uk:13, miss:19, sc:20, lsu:24,
@@ -256,10 +256,10 @@ const WEEKS = [
  {date:"2026-11-07", label:"Saturday, November 7", games:[
   ["ark","aub",{t:"12:45 PM",s:[23,26]}],["ou","fla",{t:"7:45 PM",s:[23,7]}],["ala","lsu",{t:"3:30 PM",s:[31,13]}],["uga","miss",{t:"7:30 PM",s:[42,7]}],["van","msst",{t:"4:15 PM",s:[25,23]}],["tex","miz",{t:"Noon",s:[34,20]}],["tamu","sc",{t:"3:00 PM",s:[9,17]}],["uk","tenn",{t:"6:15 PM",s:[6,34]}]]},
  {date:"2026-11-14", label:"Saturday, November 14", games:[
-  ["sc","ark",{t:"7:45 PM"}],["miz","uga",{t:"3:30 PM"}],["fla","uk",{t:"6:15 PM"}],["tex","lsu",{t:"7:30 PM"}],["aub","msst",{t:"Noon"}],["miss","ou",{t:"4:15 PM"}],["tenn","tamu",{t:"3:00 PM"}],["ala","van",{t:"12:45 PM"}]]},
+  ["sc","ark",{t:"7:45 PM",s:[6,34]}],["miz","uga",{t:"3:30 PM",s:[21,48]}],["fla","uk",{t:"6:15 PM",s:[21,14]}],["tex","lsu",{t:"7:30 PM",s:[22,21]}],["aub","msst",{t:"Noon",s:[41,9]}],["miss","ou",{d:"Sunday, Nov 15",t:"4:15 PM"}],["tenn","tamu",{t:"3:00 PM",s:[22,7]}],["ala","van",{t:"12:45 PM",s:[21,6]}]]},
  {date:"2026-11-21", label:"Saturday, November 21", games:[
-  ["utc","ala"],["sam","aub",{t:"3:30 PM"}],["van","fla"],["wof","miss",{t:"Noon"}],["tntc","msst",{t:"1:00 PM"}],["uk","miz"],
-  ["tamu","ou"],["uga","sc"],["lsu","tenn"],["ark","tex"]]},
+  ["utc","ala",{t:"2:00 PM"}],["sam","aub",{t:"3:30 PM"}],["van","fla"],["wof","miss",{t:"Noon"}],["tntc","msst",{t:"1:00 PM"}],["uk","miz",{t:"7:30 PM"}],
+  ["tamu","ou"],["uga","sc",{t:"7:30 PM"}],["lsu","tenn"],["ark","tex"]]},
  {date:"2026-11-28", label:"Saturday, November 28", games:[
   ["tex","tamu",{d:"Friday, Nov 27",t:"7:30 PM"}],["aub","ala"],["lsu","ark"],["fla","fsu",{d:"Friday, Nov 27",t:"3:30 PM"}],["gt","uga"],
   ["lou","uk"],["msst","miss",{d:"Friday, Nov 27",t:"Noon"}],["ou","miz"],["sc","clem"],["tenn","van"]]}
