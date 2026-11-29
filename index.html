@@ -185,18 +185,18 @@ footer p{margin:4px 0;max-width:70ch}
 
   <footer>
     <p>Schedule as released by the SEC. Games are on Saturday unless another day is noted. Kickoff times are Eastern and shown once they're set; dates can change.</p>
-    <p>Scores and records through Week 12 (Nov. 21). Rankings are from the AP Top 25 released November 22. Small numbers before a team name are AP ranks.</p>
-    <p>Helmets are generic icons in school colors, not official team marks. Updated November 22, 2026.</p>
+    <p>Scores and records through Week 13 (Nov. 28). Rankings are from the AP Top 25 released November 30. Small numbers before a team name are AP ranks.</p>
+    <p>Helmets are generic icons in school colors, not official team marks. Updated November 30, 2026.</p>
   </footer>
 </main>
 
 <script>
 // ===== DATA (update weekly) =====
-// Update log: scores through Week 12 (Nov 21); AP poll of Nov 22, 2026.
-const UPDATED = "November 22, 2026";
+// Update log: scores through Week 13 (Nov 28); AP poll of Nov 30, 2026.
+const UPDATED = "November 30, 2026";
 
 // AP Top 25 rank by team key (SEC teams and ranked opponents)
-const RANK = { uga:1, utah:2, tex:5, ala:6, tenn:7, lou:18, ou:19, fla:20, miss:23, miz:24, osu:25 };
+const RANK = { uga:3, miss:6, tamu:7, ou:8, ala:10, van:13, tex:14, utah:15, mich:18, gt:24, miz:25, osu:1 };
 
 const SEC = {
   ala:["Alabama","ALA","#9E1B32","#C9CDD2"], ark:["Arkansas","ARK","#9D2235","#FFFFFF"],
@@ -260,8 +260,8 @@ const WEEKS = [
   ["utc","ala",{t:"2:00 PM",s:[0,47]}],["sam","aub",{t:"3:30 PM",s:[17,59]}],["van","fla",{s:[27,34]}],["wof","miss",{t:"Noon",s:[17,59]}],["tntc","msst",{t:"1:00 PM",s:[16,34]}],["uk","miz",{t:"7:30 PM",s:[14,28]}],
   ["tamu","ou",{s:[7,28]}],["uga","sc",{t:"7:30 PM",s:[34,6]}],["lsu","tenn",{s:[13,27]}],["ark","tex",{s:[3,45]}]]},
  {date:"2026-11-28", label:"Saturday, November 28", games:[
-  ["tex","tamu",{d:"Friday, Nov 27",t:"7:30 PM"}],["aub","ala",{t:"7:30 PM"}],["lsu","ark",{t:"Noon"}],["fla","fsu",{d:"Friday, Nov 27",t:"3:30 PM"}],["gt","uga",{t:"3:30 PM"}],
-  ["lou","uk",{t:"Noon"}],["msst","miss",{d:"Friday, Nov 27",t:"Noon"}],["ou","miz",{t:"3:30 PM"}],["sc","clem",{t:"3:30 PM"}],["tenn","van",{t:"6:30 PM"}]]}
+  ["tex","tamu",{d:"Friday, Nov 27",t:"7:30 PM",s:[27,17]}],["aub","ala",{t:"7:30 PM",s:[20,27]}],["lsu","ark",{t:"Noon",s:[23,22]}],["fla","fsu",{d:"Friday, Nov 27",t:"3:30 PM",s:[40,21]}],["gt","uga",{t:"3:30 PM",s:[9,16]}],
+  ["lou","uk",{t:"Noon",s:[41,0]}],["msst","miss",{d:"Friday, Nov 27",t:"Noon",s:[19,38]}],["ou","miz",{t:"3:30 PM",s:[17,6]}],["sc","clem",{t:"3:30 PM",s:[14,28]}],["tenn","van",{t:"6:30 PM",s:[24,45]}]]}
 ];
 
 // ===== HELPERS =====
